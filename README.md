@@ -96,6 +96,8 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
+[Xem bảng điều hành Keeply](ngay-27/5-dashboard.md) · [Tải bản in một trang (PDF)](output/pdf/Keeply-Day27.pdf)
+
 - Họ và tên: Vũ Đức Thắng
 - Mã học viên: 2A202603601
 - Lớp: L3A
@@ -112,8 +114,45 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
+- Đèn bật trước: L1 đo mức giảm giữ chân D30–D60, hiện XÁM vì thiếu D60 dù đợt 3 đã giảm từ 20% xuống 13% trong W4–W6.
+- Luật chạy đầu tiên: Luật 1 áp dụng cho 61 khách dùng nặng vì phí AI ước chiếm 85,86% doanh thu nhóm trong tháng đầu, vượt ngưỡng 60%.
+- Tôi sẽ KHÔNG: Tăng giá gói 99.000đ của tất cả khách hàng để bù chi phí cho 10% người dùng nặng nhất.
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+<a id="kiem-tra"></a>
+
+## 3. Kiểm tra quyết định tháng đầu
+
+[Khối 1](docs/02-bon-de.md#bài-a--keeply-b2c) cho đơn giá, chi phí và CAC. [Khối 2](docs/08-khoi-2-so-thang-dau.md#bài-a--keeply-b2c) cho quy mô và hành vi tháng đầu. Các số tiền dưới đây là ước tính, giả định 610 khách trả phí cuối kỳ và 9.000 người miễn phí đại diện cho cả tháng, mọi khách trả phí mua cùng gói và đơn giá Khối 1 áp dụng trong tháng này.
+
+| Đối chiếu | Phép tính | Ý nghĩa |
+|---|---|---|
+| Nhóm dùng nặng | 610 × 10% = 61 khách. Phí AI 61 × 85.000 = 5.185.000đ trên 61 × 99.000 = 6.039.000đ tiền gói. | L3 ≈ 85,86%, vượt 60% trong 1 tháng. Ưu tiên Luật 1, thử bán thêm phút trong 7 ngày. Đối soát hóa đơn theo nhóm trước khi triển khai thực tế. |
+| Toàn bộ khách trả phí | 610 × 28.000 = 17.080.000đ tiền AI, đã bao gồm nhóm nặng. | O3 còn thấp hơn trần 1.000đ nên Luật 2 chưa chạy. G2 = 420.000 ÷ 71.000 ≈ 5,92 tháng. |
+| Chi phí gói miễn phí | 9.000 × 2.500 = 22.500.000đ, cao hơn phí AI của toàn bộ khách trả tiền. | Nếu phân bổ đều phí này thì còn (610 × 71.000 − 22.500.000) ÷ 610 ≈ 34.115đ/khách/tháng, cần khoảng 12,31 tháng hoàn vốn. Đây là kịch bản bổ sung, giữ nguyên định nghĩa G2. |
+| Khả năng giữ khách trả phí | Không có lịch sử hủy thuê bao theo kênh hoặc dữ liệu 12 tháng. | O2 và G1 chưa có số. Luật 5 chưa chạy. Tài khoản ngừng ghi biên bản vẫn có thể trả phí. |
+
+Chưa có hóa đơn thực tế tách riêng nhóm nặng trong Khối 2. Nếu đơn giá Khối 1 không còn áp dụng, chưa đủ bằng chứng để chạy Luật 1. Khi đó cần đối soát L3, O3 và G2 trước khi ra quyết định.
+
+### Hồ sơ cho ba cổng
+
+Chọn 14/12/2026 làm ngày 0 của kế hoạch. Các báo cáo dưới đây ghi dữ liệu hiện có và bằng chứng cần bổ sung khi tới hạn. Chưa kết luận vượt cổng tương lai.
+
+<a id="ngay30"></a>
+
+**Ngày 30 · 13/01/2027 · Báo cáo kích hoạt.** Trong 12.000 tài khoản mới, 4.080 tạo được biên bản ngay ngày đầu, tương ứng 34%. Chưa có số tách theo tuần. PM xuất số đăng ký và số tạo biên bản thật trong 24 giờ của hai tuần 14–20/12 và 21–27/12. Chỉ tính tuần có mẫu số dương và đủ thời gian theo dõi. Mục tiêu là xác định nền kích hoạt có thể lặp lại.
+
+<a id="ngay60"></a>
+
+**Ngày 60 · 12/02/2027 · Bảng giữ chân.** So sánh các đợt ở cùng độ tuổi theo dữ liệu hiện có.
+
+| Đợt | W4 | W5 | W6 | W7 | Giảm tương đối W4–W6 |
+|---|---:|---:|---:|---:|---:|
+| 1 | 37% | 36% | 35% | 35% | 5,41% |
+| 2 | 34% | 33% | 32% | 32% | 5,88% |
+| 3 · sau quảng cáo | 20% | 16% | 13% | Chưa có | 35,00% |
+
+Đợt 3 mất 7 điểm phần trăm, tương đương 35% mức ban đầu. Kiểm tra nguồn quảng cáo của đợt này trước khi tăng ngân sách. W4 và W6 không trùng hai cửa sổ D30 và D60 đã chốt. Chưa đủ hai đợt có số người hoạt động D30 và dữ liệu D60 để kích hoạt Luật 3. Khi tới cổng, PM tính L1 cho nhóm bắt đầu ngày 14/12 từ nhật ký tạo biên bản ở ngày 24–30 và 54–60 sau đăng ký.
+
+<a id="ngay90"></a>
+
+**Ngày 90 · 14/03/2027 · Báo cáo nâng cấp.** Đề cho tỷ lệ dùng thử sang trả phí 5,1%. Dùng trực tiếp con số này cho O1 tháng đầu. Số 610 là số khách trả tiền cuối kỳ, không đại diện cho số giao dịch nâng cấp mới. O1 nằm trong dải vàng và chưa có hai tháng liên tục dưới 5% để chạy Luật 4. Tại cổng, ghép mã đăng ký miễn phí tháng 02/2027 với lần thanh toán thành công đầu tiên cùng tháng, loại hoàn tiền. Mức đúng 5% trượt cổng dù chưa kích hoạt Luật 4.
